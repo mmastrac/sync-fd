@@ -1,0 +1,12 @@
+[package]
+name = "sync-fd"
+version = "0.1.0"
+edition = "2024"
+description = "`sync` primitives with associated file descriptors"
+authors = ["Matt Mastracci <matthew@mastracci.com>"]
+license = "Apache-2.0 OR MIT"
+repository = "https://github.com/mmastrac/sync-fd"
+readme = "README.md"
+
+[dependencies]
+libc = "0.2"
